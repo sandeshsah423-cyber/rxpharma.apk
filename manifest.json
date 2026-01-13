@@ -1,0 +1,24 @@
+
+{
+  "name": "RxPharma Global Terminal",
+  "short_name": "RxPharma",
+  "description": "Professional Clinical Intelligence Hub & NPC License Prep Terminal.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1043/1043004.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1043/1043004.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
